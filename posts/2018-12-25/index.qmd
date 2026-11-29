@@ -21,3 +21,5 @@ A new year, a new project!
 ## Video
 
 {{< video https://youtu.be/7lSlye1DHac >}}
+
+Dr. Schertzer, Telecaster Neck Pick up.
